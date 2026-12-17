@@ -1,0 +1,25 @@
+/* PALETA EDITABLE: cambia este archivo y súbelo de nuevo a GitHub.
+   No necesitas regenerar el sitio para cambiar los colores.
+   --brand-hue-shift: 0 = azul actual; 60 = morado.
+   Mantén el fondo y los textos neutros si solo quieres cambiar el acento. */
+:root {
+  --brand-hue-shift: 0;
+
+  --background: #f8f8f8;
+  --foreground: #202a32;
+  --muted-foreground: #596772;
+  --card: #fefefe;
+  --primary-foreground: #fcfcfc;
+
+  /* Todos los tonos de acento cambian juntos con --brand-hue-shift. */
+  --primary: hsl(from #0076b8 calc(h + var(--brand-hue-shift)) s l);
+  --secondary: hsl(from #e8f6ff calc(h + var(--brand-hue-shift)) s l);
+  --muted: hsl(from #edf3f7 calc(h + var(--brand-hue-shift)) s l);
+  --accent: hsl(from #d4f1ff calc(h + var(--brand-hue-shift)) s l);
+  --border: hsl(from #d6e3eb calc(h + var(--brand-hue-shift)) s l);
+  --art-line: hsl(from #72bfe8 calc(h + var(--brand-hue-shift)) s l);
+  --art-glow: hsl(from #00bfff calc(h + var(--brand-hue-shift)) s l);
+  --cluster-0: var(--primary);
+  --cluster-1: var(--art-glow);
+  --cluster-2: hsl(from #798ed5 calc(h + var(--brand-hue-shift)) s l);
+}
